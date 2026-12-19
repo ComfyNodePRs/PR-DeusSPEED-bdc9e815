@@ -93,3 +93,9 @@ This implementation uses fixed schedules and dense attention. It does not implem
 Share the JSON, model family, sampler, scheduler, steps, CFG, dimensions and a matched baseline. Check your images and workflow metadata before posting. Please identify experimental configurations clearly.
 
 Run `python -m unittest discover -s tests` from this folder for the CPU checks.
+
+## License
+
+DeusSPEED's original code is available under the [MIT License](LICENSE). Keep the copyright and license notice with copies or substantial portions of the code.
+
+[ComfyUI](https://github.com/Comfy-Org/ComfyUI/blob/master/LICENSE) is distributed separately under GPL-3.0. Dependencies and model weights retain their own licenses.

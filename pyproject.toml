@@ -3,6 +3,7 @@ name = "deusspeed"
 version = "0.1.0"
 description = "Progressive spectral sampling, CFG reuse and transformer feature caching for ComfyUI. Four presets and advanced controls. Tested on MOSS-Image SFT. Other adapters are experimental."
 readme = "README.md"
+license = { file = "LICENSE" }
 dependencies = []
 
 [project.urls]
