@@ -1,0 +1,18 @@
+{
+  "architecture": "auto",
+  "progressive": true,
+  "scales": "0.5,0.75,1",
+  "transitions": "0.3,0.6",
+  "correction": true,
+  "min_side": 16,
+  "cfg_cache": true,
+  "cfg_interval": 2,
+  "features": true,
+  "leading": 2,
+  "trailing": 2,
+  "reuse": 1,
+  "fresh_start": 2,
+  "fresh_end": 3,
+  "fallback": "warn",
+  "statistics": true
+}
