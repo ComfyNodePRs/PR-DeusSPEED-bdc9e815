@@ -1,5 +1,7 @@
 # DeusSPEED
 
+![DeusSPEED wordmark beside a running fox in orange, ivory and violet brushstrokes](assets/banner.png)
+
 **Three ways to speed up a diffusion workflow. One MODEL connection.**
 
 Start with **Balanced**. If you want to tune the trade-off yourself, **DeusSPEED Advanced** exposes the resolution schedule, guidance refresh and transformer cache independently. Both nodes take a MODEL and return a patched clone. Your original model stays available for side-by-side comparisons.
